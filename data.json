@@ -1,0 +1,14 @@
+[
+    {
+        "amount": 15000.0,
+        "date": "2026-04-28",
+        "category": "Scholarship",
+        "type": "income"
+    },
+    {
+        "amount": 2000.0,
+        "date": "2026-04-28",
+        "category": "Coffee & Snacks",
+        "type": "expense"
+    }
+]
